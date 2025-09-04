@@ -62,3 +62,8 @@ DerivedData
 *.recipe
 *.idb
 *.lastcodeanalysissucceeded
+
+# CMake common out of tree build dir names
+build/
+build-*/
+build_*/
